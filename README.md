@@ -35,27 +35,9 @@ The script connects to Telegram using a user account and scans messages from spe
 
 Install dependencies using **requirements.txt**
 
-::: tabs
-
-@tab Windows
-
 ```
 pip install -r requirements.txt
 ```
-
-@tab Linux
-
-```
-pip3 install -r requirements.txt
-```
-
-@tab macOS
-
-```
-pip3 install -r requirements.txt
-```
-
-:::
 
 ---
 
@@ -105,10 +87,6 @@ messages
 
 # Schedule & Channels Configuration
 
-::: tabs
-
-@tab Schedule
-
 Edit parsing limits or scheduling parameters inside the script:
 
 ```python
@@ -119,48 +97,13 @@ This value controls how many messages will be scanned from each channel.
 
 ---
 
-@tab Channels
-
-Channels are defined in `channels.txt`.
-
-Example:
-
-```
-https://t.me/channel_one
-https://t.me/channel_two
-```
-
-You can add unlimited channels.
-
-:::
-
----
-
 # Run
 
 Start the parser:
 
-::: tabs
-
-@tab Windows
-
 ```
 python parser.py
 ```
-
-@tab Linux
-
-```
-python3 parser.py
-```
-
-@tab macOS
-
-```
-python3 parser.py
-```
-
-:::
 
 ---
 
