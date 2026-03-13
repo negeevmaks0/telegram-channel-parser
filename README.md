@@ -43,7 +43,7 @@ pip install -r requirements.txt
 
 # Setup
 
-## 1 Create `.env`
+## 1. Create `.env`
 
 Copy `.env.example` and fill your credentials.
 
@@ -55,7 +55,7 @@ PHONE_NUMBER=+123456789
 
 ---
 
-## 2 Configure channels
+## 2. Configure channels
 
 Edit `channels.txt`
 
